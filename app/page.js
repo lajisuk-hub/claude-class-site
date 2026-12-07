@@ -1,9 +1,10 @@
 'use client';
 import { useEffect, useState } from 'react';
+import CopyBox from './CopyBox';
 import { TODAY, FLOW, PREP, TERMS, CAN, SAFETY, KEEP, MEDIA, APPS, DAY, COOP, FORMULA, MORNING, FAQ } from './data';
 
 const NAV = [
-  ['today', '오늘 연수'], ['prep', '준비'], ['claude', '클로드란'], ['safe', '안전하게'],
+  ['/lecture', '📖 강의 자료'], ['today', '오늘 연수'], ['prep', '준비'], ['claude', '클로드란'], ['safe', '안전하게'],
   ['formula', '말하는 법'], ['media', '실습①'], ['apps', '실습②'], ['coop', '함께 쓰기'],
   ['day', '하루과정'], ['morning', '디지털 도구'], ['faq', '막힐 때'],
 ];
@@ -13,24 +14,6 @@ function fill(p, v) {
     .replaceAll('{age}', v.age || '5세')
     .replaceAll('{topic}', v.topic || '겨울')
     .replaceAll('{need}', v.need || '말로 표현하기 어려운');
-}
-
-function CopyBox({ text, small }) {
-  const [done, setDone] = useState(false);
-  const copy = async () => {
-    try { await navigator.clipboard.writeText(text); }
-    catch {
-      const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t);
-      t.select(); document.execCommand('copy'); t.remove();
-    }
-    setDone(true); setTimeout(() => setDone(false), 1800);
-  };
-  return (
-    <div className={'prompt' + (small ? ' small' : '')}>
-      <pre>{text}</pre>
-      <button onClick={copy} className={done ? 'copied' : ''}>{done ? '✔ 복사됐어요' : '📋 복사하기'}</button>
-    </div>
-  );
 }
 
 export default function Page() {
@@ -56,7 +39,7 @@ export default function Page() {
     <>
       <nav className="nav">
         <div className="nav-in">
-          {NAV.map(([id, n]) => <a key={id} href={'#' + id}>{n}</a>)}
+          {NAV.map(([id, n]) => <a key={id} href={id.startsWith('/') ? id : '#' + id}>{n}</a>)}
         </div>
       </nav>
 
@@ -65,7 +48,7 @@ export default function Page() {
           <div className="brand">영유아교육디자인연구소</div>
           <h1>우리원의 <em>작은 개발자!</em><br />클로드 연수 길잡이</h1>
           <p>화면을 보며 하나씩 따라 하고, 프롬프트는 <b>복사 단추</b> 한 번으로.<br />오늘 배운 것은 이 페이지에 다 있어요.</p>
-          <a className="btn" href="#media">바로 실습하러 가기 →</a>
+          <div className="hero-links"><a className="btn" href="/lecture">📖 2시간 강의 자료</a><a className="btn ghost" href="#media">바로 실습하기 →</a></div>
         </div>
         <img src="/cover.jpg" alt="Digital+Claude 하루과정 표지" />
       </header>

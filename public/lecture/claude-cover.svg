@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="Pretendard, 'Malgun Gothic', sans-serif">
+  <rect width="800" height="1000" fill="#fdf6e8"/>
+  <circle cx="660" cy="150" r="60" fill="#ffd45c"/>
+  <g stroke="#ffd45c" stroke-width="8" stroke-linecap="round">
+    <line x1="660" y1="60" x2="660" y2="30"/><line x1="750" y1="150" x2="780" y2="150"/>
+    <line x1="724" y1="86" x2="745" y2="65"/><line x1="724" y1="214" x2="745" y2="235"/>
+  </g>
+  <ellipse cx="150" cy="140" rx="70" ry="30" fill="#cfe6f7"/>
+  <ellipse cx="190" cy="125" rx="45" ry="28" fill="#cfe6f7"/>
+  <text x="400" y="300" text-anchor="middle" font-size="76" font-weight="900" fill="#5a3b2e">어린이집의</text>
+  <text x="400" y="400" text-anchor="middle" font-size="88" font-weight="900" fill="#e8786a">하루일과의</text>
+  <text x="400" y="510" text-anchor="middle" font-size="104" font-weight="900" fill="#8bb85c">비밀</text>
+  <rect x="190" y="545" width="420" height="44" rx="22" fill="#ffe7a8"/>
+  <text x="400" y="575" text-anchor="middle" font-size="22" fill="#5a3b2e">아이들의 하루 속에 담긴 성장 이야기</text>
+  <rect x="0" y="820" width="800" height="180" fill="#f3e2c4"/>
+  <g>
+    <circle cx="190" cy="760" r="58" fill="#ffe0c2"/><path d="M132 745 Q190 680 248 745 Q240 715 190 702 Q140 715 132 745Z" fill="#6b4630"/>
+    <circle cx="170" cy="765" r="7" fill="#3a2a20"/><circle cx="210" cy="765" r="7" fill="#3a2a20"/>
+    <path d="M175 790 Q190 802 205 790" stroke="#c0504d" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="140" y="815" width="100" height="110" rx="30" fill="#7cc4a4"/>
+  </g>
+  <g>
+    <circle cx="400" cy="760" r="58" fill="#ffe0c2"/><path d="M342 750 Q400 670 458 750 L458 790 Q450 720 400 712 Q350 720 342 790Z" fill="#4a2f22"/>
+    <circle cx="380" cy="765" r="7" fill="#3a2a20"/><circle cx="420" cy="765" r="7" fill="#3a2a20"/>
+    <path d="M385 790 Q400 802 415 790" stroke="#c0504d" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="350" y="815" width="100" height="110" rx="30" fill="#f0a3b5"/>
+  </g>
+  <g>
+    <circle cx="610" cy="760" r="58" fill="#ffe0c2"/><path d="M552 745 Q610 685 668 745 Q655 712 610 704 Q565 712 552 745Z" fill="#7a5235"/>
+    <circle cx="590" cy="765" r="7" fill="#3a2a20"/><circle cx="630" cy="765" r="7" fill="#3a2a20"/>
+    <path d="M595 790 Q610 802 625 790" stroke="#c0504d" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="560" y="815" width="100" height="110" rx="30" fill="#8fb6e8"/>
+  </g>
+  <text x="400" y="975" text-anchor="middle" font-size="20" fill="#a08670">클로드가 「그림 코드(SVG)」로 그린 표지</text>
+</svg>
