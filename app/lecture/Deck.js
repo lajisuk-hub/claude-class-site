@@ -112,7 +112,7 @@ function Slide({ s, jump }) {
       </div>);
     case 'cover': return (
       <div className="sl cover">
-        <div className="coverImg" style={{ backgroundImage: 'url(/cover.jpg)' }} />
+        <div className="coverImg" style={{ backgroundImage: 'url(/lecture/crosswalk.jpg)' }} />
         <div className="coverText">
           <p className="kick">AI(클로드) 활용 맞춤형 교수매체 제작 교원 연수</p>
           <h1>{TITLE}</h1>
